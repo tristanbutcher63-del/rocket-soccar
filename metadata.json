@@ -1,0 +1,6 @@
+{
+  "name": "Rocket Arena 3D",
+  "description": "High-speed 3D car soccer with mega stadiums, driveable wall slants, 1v1 and 2v2 bot matches, mutators, supply crates, 3D garage, custom camera settings, and full controller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
